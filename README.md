@@ -1,4 +1,4 @@
-# 🚍Smart Public Transport Management System
+<img width="1549" height="1599" alt="Screenshot 2026-06-02 at 7 16 03 PM" src="https://github.com/user-attachments/assets/baadcbfc-17e1-4796-822a-117fe7e4f232" /> 🚍Smart Public Transport Management System
 
 A console-based **C++ Transport Management System** developed using **Object-Oriented Programming (OOP)** concepts.  
 This project helps users explore public transport services like buses, trains, and metro routes along with fare calculation and route search functionality.
@@ -59,8 +59,7 @@ Smart-Public-Transport-System/
 │
 ├── main.cpp
 ├── README.md
-├── screenshots/
-└── output.txt
+└── Figma Desigen
 
 ---
 
@@ -156,6 +155,11 @@ Through this project, I learned:
 - Real-world Project Structure
 
 ---
+
+# Figma Design
+https://www.figma.com/design/gxAayN3XgZPZhvqKacoEQx/Smart-Public-Transport-System-UI?node-id=0-1&t=RuMiddE3yQk46e2I-1
+
+-----
 
 # 👩‍💻Author
 
