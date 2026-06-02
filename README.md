@@ -1,4 +1,4 @@
-<img width="1549" height="1599" alt="Screenshot 2026-06-02 at 7 16 03 PM" src="https://github.com/user-attachments/assets/baadcbfc-17e1-4796-822a-117fe7e4f232" /> 🚍Smart Public Transport Management System
+# 🚍Smart Public Transport Management System
 
 A console-based **C++ Transport Management System** developed using **Object-Oriented Programming (OOP)** concepts.  
 This project helps users explore public transport services like buses, trains, and metro routes along with fare calculation and route search functionality.
